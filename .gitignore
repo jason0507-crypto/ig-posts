@@ -1,1 +1,4 @@
 .env
+posts/*/img/
+posts/*/crop/
+posts/*/html/
